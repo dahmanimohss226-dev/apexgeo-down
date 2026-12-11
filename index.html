@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ApexGeo — تحميل التطبيق | Apex Founders</title>
+  <meta name="description" content="حمّل ApexGeo لنظام Windows — النسخة التجريبية 0.4.0-beta.1 من تطوير فريق Apex Founders." />
+  <meta name="theme-color" content="#1f4fff" />
+  <link rel="icon" href="/apex-logo-trimmed.png" />
+  <meta property="og:title" content="ApexGeo — تحميل التطبيق" />
+  <meta property="og:description" content="النسخة التجريبية 0.4.0-beta.1 لنظام Windows — من فريق Apex Founders." />
+  <meta property="og:image" content="/apex-logo-trimmed.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- SVG filter used for the liquid-glass refraction effect -->
+  <svg class="sr-only" aria-hidden="true" width="0" height="0">
+    <filter id="liquid" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.012" numOctaves="2" seed="7" result="noise">
+        <animate attributeName="baseFrequency" dur="18s" values="0.008 0.012;0.012 0.008;0.008 0.012" repeatCount="indefinite" />
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="38" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+  </svg>
+
+  <!-- Animated fluid background -->
+  <div class="bg" aria-hidden="true">
+    <div class="blobs">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="blob b3"></span>
+      <span class="blob b4"></span>
+    </div>
+    <div class="grain"></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav glass reveal">
+    <a href="#top" class="nav-brand" aria-label="ApexGeo">
+      <span class="logo-crop logo-sm" role="img" aria-label="Apex"></span>
+      <span class="nav-geo">Geo</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#features">المميزات</a>
+      <a href="#install">التثبيت</a>
+      <a href="#team">الفريق</a>
+    </nav>
+    <a class="nav-cta" href="#download">تحميل</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="badge glass reveal">
+        <span class="dot"></span>
+        النسخة التجريبية الجديدة متاحة الآن · v0.4.0-beta.1
+      </div>
+
+      <div class="hero-logo glass tilt reveal" data-tilt>
+        <span class="shine" aria-hidden="true"></span>
+        <span class="logo-crop logo-lg" role="img" aria-label="Apex"></span>
+        <span class="hero-geo">Geo</span>
+      </div>
+
+      <h1 class="reveal">
+        استكشف الخرائط<br />
+        <span class="grad">بضغطة زر.</span>
+      </h1>
+      <p class="lead reveal">
+        ApexGeo تطبيق سطح مكتب لنظام Windows، صُمّم ليكون سريعاً وأنيقاً وسهل الاستخدام.
+        حمّل النسخة التجريبية الآن وكن من أوائل المجرّبين.
+      </p>
+
+      <div id="download" class="download glass reveal">
+        <span class="shine" aria-hidden="true"></span>
+        <div class="download-info">
+          <div class="win-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+          </div>
+          <div>
+            <strong>ApexGeo لنظام Windows</strong>
+            <small>الإصدار 0.4.0-beta.1 · ملف تثبيت ‎.exe</small>
+          </div>
+        </div>
+        <a class="btn-download magnetic"
+           id="downloadBtn"
+           href="https://github.com/dahmanimohss226-dev/apexgeo/releases/download/v0.4.0-beta.1/ApexGeo-0.4.0-beta.1-setup.exe"
+           download>
+          <span class="btn-liquid" aria-hidden="true"></span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+          <span class="btn-label">تحميل الآن</span>
+        </a>
+      </div>
+      <p class="fine reveal">مجاني · Windows 10 / 11 (64-bit) · نسخة تجريبية قد تحتوي على بعض الأخطاء</p>
+
+      <a href="#features" class="scroll-hint" aria-label="مرّر للأسفل"><span></span></a>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+      <h2 class="section-title reveal">لماذا <span class="grad">ApexGeo</span>؟</h2>
+      <div class="cards">
+        <article class="card glass tilt reveal" data-tilt>
+          <span class="shine" aria-hidden="true"></span>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+          </div>
+          <h3>سريع وخفيف</h3>
+          <p>أداء سلس على جهازك دون استهلاك مفرط للموارد.</p>
+        </article>
+        <article class="card glass tilt reveal" data-tilt>
+          <span class="shine" aria-hidden="true"></span>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg>
+          </div>
+          <h3>مصمّم للجغرافيا</h3>
+          <p>أدوات مبنية حول الخرائط والبيانات المكانية بشكل واضح ومباشر.</p>
+        </article>
+        <article class="card glass tilt reveal" data-tilt>
+          <span class="shine" aria-hidden="true"></span>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M8 21h8"/></svg>
+          </div>
+          <h3>واجهة عصرية</h3>
+          <p>تصميم نظيف وبسيط يركّز على ما يهمّك فعلاً.</p>
+        </article>
+        <article class="card glass tilt reveal" data-tilt>
+          <span class="shine" aria-hidden="true"></span>
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+          </div>
+          <h3>تحديثات مستمرة</h3>
+          <p>نطوّر التطبيق باستمرار بناءً على ملاحظاتكم.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- INSTALL -->
+    <section id="install" class="section">
+      <h2 class="section-title reveal">التثبيت في <span class="grad">3 خطوات</span></h2>
+      <ol class="steps">
+        <li class="step glass reveal">
+          <span class="step-num">1</span>
+          <div>
+            <h3>حمّل الملف</h3>
+            <p>اضغط على زر «تحميل الآن» لتنزيل ملف <code>ApexGeo-0.4.0-beta.1-setup.exe</code>.</p>
+          </div>
+        </li>
+        <li class="step glass reveal">
+          <span class="step-num">2</span>
+          <div>
+            <h3>شغّل المُثبّت</h3>
+            <p>افتح الملف. إذا ظهرت نافذة Windows SmartScreen اضغط على «More info» ثم «Run anyway».</p>
+          </div>
+        </li>
+        <li class="step glass reveal">
+          <span class="step-num">3</span>
+          <div>
+            <h3>ابدأ الاستكشاف</h3>
+            <p>اتبع خطوات المُثبّت ثم افتح ApexGeo من قائمة ابدأ.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section">
+      <p class="eyebrow reveal">الفريق الذي يقف خلف التطبيق</p>
+      <h2 class="section-title reveal"><span class="grad">Apex Founders</span></h2>
+      <div class="team" id="teamGrid"></div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section final">
+      <div class="final-card glass reveal">
+        <span class="shine" aria-hidden="true"></span>
+        <h2>جاهز للتجربة؟</h2>
+        <p>حمّل ApexGeo الآن وشاركنا رأيك.</p>
+        <a class="btn-download magnetic"
+           href="https://github.com/dahmanimohss226-dev/apexgeo/releases/download/v0.4.0-beta.1/ApexGeo-0.4.0-beta.1-setup.exe"
+           download>
+          <span class="btn-liquid" aria-hidden="true"></span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14" /></svg>
+          <span class="btn-label">تحميل ApexGeo</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Apex Founders</span>
+    <span class="sep">·</span>
+    <span>ApexGeo v0.4.0-beta.1</span>
+  </footer>
+
+  <div class="toast glass" id="toast" role="status" aria-live="polite">بدأ التحميل… شكراً لتجربتك ApexGeo ✨</div>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
